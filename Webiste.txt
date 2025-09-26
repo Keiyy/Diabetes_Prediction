@@ -1,0 +1,1 @@
+https://diabetesprediction-group12.streamlit.app/
